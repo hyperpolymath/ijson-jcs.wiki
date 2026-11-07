@@ -1,0 +1,10 @@
+= I-JSON + JCS
+
+Rust validation and canonicalisation for the estate JSON profile.
+
+* https://github.com/hyperpolymath/ijson-jcs/blob/main/README.md[Library and CLI documentation]
+* https://github.com/hyperpolymath/ijson-jcs/pull/15[Portable integration candidate and qualification status]
+* https://github.com/hyperpolymath/ijson-jcs/tree/codex/cross-platform-assurance/docs/onboarding[AI warm-ups: user, developer, platform maintainer and theorist]
+* https://github.com/hyperpolymath/ijson-jcs/blob/codex/cross-platform-assurance/docs/TEST-NEEDS.adoc[Test and benchmark acceptance record]
+
+The Rust integration candidate is under review. A wiki page, container recipe or test matrix does not establish a completed proof or estate-wide admission. JCS bytes have no trailing newline; the estate file profile requires exactly one final LF.
